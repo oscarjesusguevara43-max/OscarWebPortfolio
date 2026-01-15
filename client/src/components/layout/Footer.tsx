@@ -1,0 +1,55 @@
+import { Monitor, Heart, CreditCard } from "lucide-react";
+
+export function Footer() {
+  return (
+    <footer className="bg-slate-900 text-slate-300 py-12 border-t border-slate-800">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="grid md:grid-cols-4 gap-8 mb-8">
+          <div className="col-span-1 md:col-span-1">
+            <div className="flex items-center gap-2 mb-4 text-white">
+              <Monitor size={24} className="text-primary-foreground" />
+              <span className="text-xl font-bold font-heading">Oscar Web Studio</span>
+            </div>
+            <p className="text-sm text-slate-400 mb-4">
+              Diseños que convierten visitantes en clientes. Tu socio digital para el crecimiento de tu negocio local.
+            </p>
+          </div>
+          
+          <div>
+            <h3 className="text-white font-semibold mb-4">Enlaces Rápidos</h3>
+            <ul className="space-y-2 text-sm">
+              <li><a href="#" className="hover:text-white transition-colors">Inicio</a></li>
+              <li><a href="#portfolio" className="hover:text-white transition-colors">Portafolio</a></li>
+              <li><a href="#services" className="hover:text-white transition-colors">Servicios</a></li>
+              <li><a href="#contact" className="hover:text-white transition-colors">Contacto</a></li>
+            </ul>
+          </div>
+          
+          <div>
+            <h3 className="text-white font-semibold mb-4">Legal</h3>
+            <ul className="space-y-2 text-sm">
+              <li><a href="#" className="hover:text-white transition-colors">Términos de servicio</a></li>
+              <li><a href="#" className="hover:text-white transition-colors">Política de privacidad</a></li>
+            </ul>
+          </div>
+          
+          <div>
+            <h3 className="text-white font-semibold mb-4">Pagos Aceptados</h3>
+            <div className="flex gap-3 text-slate-400">
+               <CreditCard size={24} />
+               {/* Add more icons if needed */}
+               <span className="text-xs self-center">Transferencia, Tarjeta, Efectivo</span>
+            </div>
+          </div>
+        </div>
+        
+        <div className="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
+          <p>&copy; {new Date().getFullYear()} Oscar Web Studio. Todos los derechos reservados.</p>
+          <p className="flex items-center gap-1 mt-2 md:mt-0">
+            Hecho con <Heart size={12} className="text-red-500 fill-red-500" /> para negocios locales
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}
