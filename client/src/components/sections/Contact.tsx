@@ -8,7 +8,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
-import { Loader2, Send, Mail, Phone, MapPin } from "lucide-react";
+import { Loader2, Send, Mail, Phone, MessageSquare } from "lucide-react";
 
 const formSchema = z.object({
   name: z.string().min(2, "El nombre es muy corto"),
