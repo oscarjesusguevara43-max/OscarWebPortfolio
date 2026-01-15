@@ -18,21 +18,6 @@ const services = [
     title: "Integración WhatsApp",
     description: "Botones de chat directo y formularios de contacto para captar leads al instante.",
   },
-  {
-    icon: Search,
-    title: "SEO Local Básico",
-    description: "Configuración para que tu negocio aparezca en las búsquedas de tu zona.",
-  },
-  {
-    icon: Server,
-    title: "Hosting y Dominio",
-    description: "Me encargo de toda la configuración técnica. Tu sitio siempre en línea.",
-  },
-  {
-    icon: Wrench,
-    title: "Mantenimiento",
-    description: "Actualizaciones mensuales y copias de seguridad para tu tranquilidad.",
-  },
 ];
 
 export function Services() {

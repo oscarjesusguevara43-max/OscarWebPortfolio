@@ -66,8 +66,18 @@ export function Contact() {
                 </div>
                 <div>
                   <h3 className="font-bold text-slate-900 mb-1">WhatsApp Directo</h3>
-                  <p className="text-slate-600">+123 456 7890</p>
+                  <p className="text-slate-600">+58 412-0414897</p>
                   <p className="text-sm text-slate-500 mt-1">Respuesta rápida</p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4">
+                <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-primary flex-shrink-0">
+                  <MessageSquare size={24} />
+                </div>
+                <div>
+                  <h3 className="font-bold text-slate-900 mb-1">Mensajes</h3>
+                  <p className="text-slate-600">0412-0414897</p>
                 </div>
               </div>
 
@@ -77,18 +87,7 @@ export function Contact() {
                 </div>
                 <div>
                   <h3 className="font-bold text-slate-900 mb-1">Email</h3>
-                  <p className="text-slate-600">contacto@oscarwebstudio.com</p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-primary flex-shrink-0">
-                  <MapPin size={24} />
-                </div>
-                <div>
-                  <h3 className="font-bold text-slate-900 mb-1">Ubicación</h3>
-                  <p className="text-slate-600">Servicio 100% Remoto</p>
-                  <p className="text-sm text-slate-500 mt-1">Disponible para todo el país</p>
+                  <p className="text-slate-600">oscarjesusguevara43@gmail.com</p>
                 </div>
               </div>
             </div>

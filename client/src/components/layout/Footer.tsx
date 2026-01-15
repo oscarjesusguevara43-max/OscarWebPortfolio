@@ -44,7 +44,7 @@ export function Footer() {
         </div>
         
         <div className="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
-          <p>&copy; {new Date().getFullYear()} Oscar Web Studio. Todos los derechos reservados.</p>
+          <p>&copy; 2026 Oscar Guevara – Todos los derechos reservados</p>
           <p className="flex items-center gap-1 mt-2 md:mt-0">
             Hecho con <Heart size={12} className="text-red-500 fill-red-500" /> para negocios locales
           </p>
