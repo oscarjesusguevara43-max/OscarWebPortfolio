@@ -1,22 +1,22 @@
 import { motion } from "framer-motion";
-import { Smartphone, Layout, Search, MessageSquare, Server, Wrench } from "lucide-react";
+import { Smartphone, Layout, MessageSquare } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 
 const services = [
   {
     icon: Layout,
-    title: "Diseño Web Responsive",
-    description: "Sitios que se adaptan perfectamente a computadoras, tablets y celulares.",
+    title: "Responsive Web Design",
+    description: "Sites that adapt perfectly to desktops, tablets, and smartphones.",
   },
   {
     icon: Smartphone,
-    title: "Optimización Móvil",
-    description: "Experiencia de usuario fluida diseñada pensando primero en dispositivos móviles.",
+    title: "Mobile Optimization",
+    description: "Fluid user experience designed with mobile-first thinking in mind.",
   },
   {
     icon: MessageSquare,
-    title: "Integración WhatsApp",
-    description: "Botones de chat directo y formularios de contacto para captar leads al instante.",
+    title: "WhatsApp Integration",
+    description: "Direct chat buttons and contact forms to capture leads instantly.",
   },
 ];
 
@@ -25,12 +25,12 @@ export function Services() {
     <section id="services" className="py-24 bg-white">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <Badge className="mb-4 bg-green-100 text-secondary hover:bg-green-100 border-none px-4 py-1">Servicios</Badge>
+          <Badge className="mb-4 bg-green-100 text-secondary hover:bg-green-100 border-none px-4 py-1">Services</Badge>
           <h2 className="text-3xl md:text-4xl font-bold font-heading mb-4 text-slate-900">
-            Todo lo que necesitas
+            Everything You Need
           </h2>
           <p className="text-slate-600">
-            Soluciones integrales para que no tengas que preocuparte por la tecnología.
+            Integral solutions so you don't have to worry about technology.
           </p>
         </div>
 

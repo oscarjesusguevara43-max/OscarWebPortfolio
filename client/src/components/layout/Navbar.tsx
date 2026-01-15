@@ -18,10 +18,10 @@ export function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: "Inicio", href: "/" },
-    { name: "Portafolio", href: "#portfolio" },
-    { name: "Servicios", href: "#services" },
-    { name: "Contacto", href: "#contact" },
+    { name: "Home", href: "/" },
+    { name: "Portfolio", href: "#portfolio" },
+    { name: "Services", href: "#services" },
+    { name: "Contact", href: "#contact" },
   ];
 
   const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
@@ -70,7 +70,7 @@ export function Navbar() {
             className="bg-primary hover:bg-primary/90 text-white font-medium px-6 rounded-full"
             onClick={() => document.querySelector("#contact")?.scrollIntoView({ behavior: "smooth" })}
           >
-            Solicitar sitio
+            Get a Quote
           </Button>
         </div>
 
@@ -97,7 +97,7 @@ export function Navbar() {
             </a>
           ))}
           <Button className="w-full bg-primary text-white mt-2">
-            Solicitar sitio
+            Get a Quote
           </Button>
         </div>
       )}

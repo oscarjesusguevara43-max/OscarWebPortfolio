@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroBg from "@assets/generated_images/web_designer_working_on_laptop_minimalist_studio_blue_tones.png";
 
@@ -28,15 +28,15 @@ export function Hero() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
               </span>
-              Disponible para nuevos proyectos
+              Available for new projects
             </div>
             
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold font-heading text-slate-900 leading-[1.1] mb-6">
-              Diseño sitios web que <span className="text-primary">venden por ti</span>
+              I design websites that <span className="text-primary">sell for you</span>
             </h1>
             
             <p className="text-lg md:text-xl text-slate-600 mb-8 leading-relaxed max-w-xl">
-              Ayudo a negocios locales a conseguir más clientes con sitios web rápidos, modernos y efectivos. Tu presencia online, elevada.
+              I help local businesses get more clients with fast, modern, and effective websites. Your online presence, elevated.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 mb-12">
@@ -45,7 +45,7 @@ export function Hero() {
                 className="bg-secondary hover:bg-secondary/90 text-white font-semibold text-lg px-8 h-14 rounded-full shadow-lg hover:shadow-xl transition-all hover:-translate-y-1"
                 onClick={() => document.querySelector("#portfolio")?.scrollIntoView({ behavior: "smooth" })}
               >
-                Ver ejemplos
+                View Examples
               </Button>
               <Button 
                 size="lg" 
@@ -53,18 +53,18 @@ export function Hero() {
                 className="border-primary text-primary hover:bg-blue-50 font-semibold text-lg px-8 h-14 rounded-full"
                 onClick={() => document.querySelector("#contact")?.scrollIntoView({ behavior: "smooth" })}
               >
-                Solicita tu sitio
+                Request a Site
               </Button>
             </div>
 
             <div className="flex items-center gap-6 text-sm font-medium text-slate-500">
               <div className="flex items-center gap-2">
                 <CheckCircle2 size={18} className="text-green-500" />
-                <span>Rápido</span>
+                <span>Fast</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 size={18} className="text-green-500" />
-                <span>Optimizado SEO</span>
+                <span>SEO Optimized</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 size={18} className="text-green-500" />

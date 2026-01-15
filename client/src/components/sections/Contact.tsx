@@ -11,9 +11,9 @@ import { useToast } from "@/hooks/use-toast";
 import { Loader2, Send, Mail, Phone, MessageSquare } from "lucide-react";
 
 const formSchema = z.object({
-  name: z.string().min(2, "El nombre es muy corto"),
-  whatsapp: z.string().min(8, "Número inválido"),
-  businessType: z.string().min(1, "Selecciona un tipo de negocio"),
+  name: z.string().min(2, "Name is too short"),
+  whatsapp: z.string().min(8, "Invalid number"),
+  businessType: z.string().min(1, "Select a business type"),
   message: z.string().optional(),
 });
 
@@ -37,8 +37,8 @@ export function Contact() {
     setTimeout(() => {
       setIsSubmitting(false);
       toast({
-        title: "¡Mensaje enviado!",
-        description: "Me pondré en contacto contigo por WhatsApp pronto.",
+        title: "Message sent!",
+        description: "I will get in touch with you on WhatsApp shortly.",
         className: "bg-green-500 text-white border-none",
       });
       form.reset();
@@ -53,10 +53,10 @@ export function Contact() {
           {/* Info Side */}
           <div>
             <h2 className="text-3xl md:text-4xl font-bold font-heading mb-6 text-slate-900">
-              ¿Listo para crecer tu negocio?
+              Ready to grow your business?
             </h2>
             <p className="text-slate-600 text-lg mb-10 leading-relaxed">
-              Déjame tus datos y hablemos sobre cómo puedo ayudarte a tener una presencia web profesional que atraiga más clientes.
+              Leave your details and let's talk about how I can help you have a professional web presence that attracts more customers.
             </p>
 
             <div className="space-y-8">
@@ -65,9 +65,9 @@ export function Contact() {
                   <Phone size={24} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900 mb-1">WhatsApp Directo</h3>
+                  <h3 className="font-bold text-slate-900 mb-1">Direct WhatsApp</h3>
                   <p className="text-slate-600">+58 412-0414897</p>
-                  <p className="text-sm text-slate-500 mt-1">Respuesta rápida</p>
+                  <p className="text-sm text-slate-500 mt-1">Fast response</p>
                 </div>
               </div>
 
@@ -76,7 +76,7 @@ export function Contact() {
                   <MessageSquare size={24} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900 mb-1">Mensajes</h3>
+                  <h3 className="font-bold text-slate-900 mb-1">Messages</h3>
                   <p className="text-slate-600">0412-0414897</p>
                 </div>
               </div>
@@ -95,7 +95,7 @@ export function Contact() {
 
           {/* Form Side */}
           <div className="bg-white p-8 md:p-10 rounded-2xl shadow-xl border border-slate-100">
-            <h3 className="text-2xl font-bold mb-6 text-slate-900">Solicita información</h3>
+            <h3 className="text-2xl font-bold mb-6 text-slate-900">Request Information</h3>
             
             <Form {...form}>
               <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
@@ -104,9 +104,9 @@ export function Contact() {
                   name="name"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>Nombre completo</FormLabel>
+                      <FormLabel>Full Name</FormLabel>
                       <FormControl>
-                        <Input placeholder="Tu nombre" className="h-12 bg-slate-50" {...field} />
+                        <Input placeholder="Your name" className="h-12 bg-slate-50" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -118,9 +118,9 @@ export function Contact() {
                   name="whatsapp"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>WhatsApp / Teléfono</FormLabel>
+                      <FormLabel>WhatsApp / Phone</FormLabel>
                       <FormControl>
-                        <Input placeholder="Ej: +52 123 456 7890" className="h-12 bg-slate-50" {...field} />
+                        <Input placeholder="e.g.: +58 412 0414897" className="h-12 bg-slate-50" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -132,19 +132,19 @@ export function Contact() {
                   name="businessType"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>Tipo de Negocio</FormLabel>
+                      <FormLabel>Business Type</FormLabel>
                       <Select onValueChange={field.onChange} defaultValue={field.value}>
                         <FormControl>
                           <SelectTrigger className="h-12 bg-slate-50">
-                            <SelectValue placeholder="Selecciona una opción" />
+                            <SelectValue placeholder="Select an option" />
                           </SelectTrigger>
                         </FormControl>
                         <SelectContent>
-                          <SelectItem value="restaurante">Restaurante / Comida</SelectItem>
-                          <SelectItem value="servicios">Servicios (Plomería, etc.)</SelectItem>
-                          <SelectItem value="tienda">Tienda / Comercio</SelectItem>
-                          <SelectItem value="profesional">Servicios Profesionales</SelectItem>
-                          <SelectItem value="otro">Otro</SelectItem>
+                          <SelectItem value="restaurant">Restaurant / Food</SelectItem>
+                          <SelectItem value="services">Services (Plumbing, etc.)</SelectItem>
+                          <SelectItem value="store">Store / Commerce</SelectItem>
+                          <SelectItem value="professional">Professional Services</SelectItem>
+                          <SelectItem value="other">Other</SelectItem>
                         </SelectContent>
                       </Select>
                       <FormMessage />
@@ -157,10 +157,10 @@ export function Contact() {
                   name="message"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>Comentarios (Opcional)</FormLabel>
+                      <FormLabel>Comments (Optional)</FormLabel>
                       <FormControl>
                         <Textarea 
-                          placeholder="Cuéntame un poco sobre tu proyecto..." 
+                          placeholder="Tell me a bit about your project..." 
                           className="min-h-[120px] bg-slate-50 resize-none" 
                           {...field} 
                         />
@@ -178,11 +178,11 @@ export function Contact() {
                   {isSubmitting ? (
                     <>
                       <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                      Enviando...
+                      Sending...
                     </>
                   ) : (
                     <>
-                      Enviar solicitud <Send className="ml-2 h-4 w-4" />
+                      Send Request <Send className="ml-2 h-4 w-4" />
                     </>
                   )}
                 </Button>

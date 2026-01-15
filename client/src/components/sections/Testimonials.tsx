@@ -3,21 +3,21 @@ import { Star, Quote } from "lucide-react";
 
 const testimonials = [
   {
-    text: "Carlos me entregó el sitio en 3 días, ¡ya estoy recibiendo más llamadas! Mis clientes dicen que es muy fácil reservar mesa ahora.",
-    author: "Roberto Gomez",
-    role: "Dueño de Restaurante",
+    text: "Oscar delivered the site in 3 days, and I'm already receiving more calls! My customers say it's so easy to book a table now.",
+    author: "Robert Gomez",
+    role: "Restaurant Owner",
     stars: 5,
   },
   {
-    text: "Necesitaba algo simple pero profesional para mi negocio de plomería. El resultado superó mis expectativas. Muy recomendado.",
-    author: "Miguel Angel",
-    role: "Plomero Independiente",
+    text: "I needed something simple but professional for my plumbing business. The result exceeded my expectations. Highly recommended.",
+    author: "Michael Angel",
+    role: "Independent Plumber",
     stars: 5,
   },
   {
-    text: "Excelente servicio y atención. El sitio carga rapidísimo y se ve genial en el celular. Oscar sabe lo que hace.",
+    text: "Excellent service and attention. The site loads very fast and looks great on mobile. Oscar knows what he's doing.",
     author: "Ana Martinez",
-    role: "Arquitecta",
+    role: "Architect",
     stars: 5,
   },
 ];
@@ -32,10 +32,10 @@ export function Testimonials() {
       <div className="container mx-auto px-4 md:px-6 relative z-10">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold font-heading mb-4 text-white">
-            Clientes Felices
+            Happy Clients
           </h2>
           <p className="text-blue-100 max-w-2xl mx-auto">
-            La satisfacción de mis clientes es mi mejor carta de presentación.
+            Client satisfaction is my best introduction letter.
           </p>
         </div>
 
