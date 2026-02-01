@@ -44,14 +44,14 @@ export function Navbar() {
     >
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
         <Link href="/">
-          <a className="flex items-center gap-2 group">
+          <div className="flex items-center gap-2 group cursor-pointer">
             <div className="bg-primary text-white p-2 rounded-lg group-hover:scale-105 transition-transform">
               <Monitor size={24} />
             </div>
             <span className={cn("text-xl font-bold font-heading tracking-tight", scrolled ? "text-slate-900" : "text-slate-900")}>
               Pho Viet Restaurant
             </span>
-          </a>
+          </div>
         </Link>
 
         {/* Desktop Nav */}
