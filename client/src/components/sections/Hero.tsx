@@ -32,11 +32,11 @@ export function Hero() {
             </div>
             
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold font-heading text-slate-900 leading-[1.1] mb-6">
-              I design websites that <span className="text-primary">sell for you</span>
+              Authentic <span className="text-primary">Vietnamese Flavor</span>
             </h1>
             
             <p className="text-lg md:text-xl text-slate-600 mb-8 leading-relaxed max-w-xl">
-              I help local businesses get more clients with fast, modern, and effective websites. Your online presence, elevated.
+              Authentic Vietnamese food in Hagerstown: pho, spring rolls, and broths cooked for 12 hours. Taste the tradition.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 mb-12">

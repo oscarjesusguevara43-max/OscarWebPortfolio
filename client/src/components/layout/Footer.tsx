@@ -8,10 +8,10 @@ export function Footer() {
           <div className="col-span-1 md:col-span-1">
             <div className="flex items-center gap-2 mb-4 text-white">
               <Monitor size={24} className="text-primary-foreground" />
-              <span className="text-xl font-bold font-heading">Oscar Web Studio</span>
+              <span className="text-xl font-bold font-heading">Pho Viet Restaurant</span>
             </div>
             <p className="text-sm text-slate-400 mb-4">
-              Designs that convert visitors into customers. Your digital partner for local business growth.
+              Authentic Vietnamese flavors in Hagerstown. Traditional recipes made with love.
             </p>
           </div>
           

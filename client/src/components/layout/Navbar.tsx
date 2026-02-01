@@ -49,7 +49,7 @@ export function Navbar() {
               <Monitor size={24} />
             </div>
             <span className={cn("text-xl font-bold font-heading tracking-tight", scrolled ? "text-slate-900" : "text-slate-900")}>
-              Oscar Web Studio
+              Pho Viet Restaurant
             </span>
           </a>
         </Link>
